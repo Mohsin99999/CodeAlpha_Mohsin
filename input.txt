@@ -1,0 +1,18 @@
+Hello, this is a sample file.
+
+You can contact us at support@example.com for help.
+For business inquiries, email business123@gmail.com.
+
+Our team members:
+john.doe@company.com
+jane_smith@work.org
+
+Random text here...
+
+Another email: test.email+demo@yahoo.com
+
+Invalid emails (should not be picked):
+abc@com
+hello@.com
+
+Thank you!
